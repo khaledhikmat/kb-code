@@ -1,0 +1,23 @@
+# Python & virtualenv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Local secrets & personal config (NEVER commit to public repo)
+.env
+credentials.json
+token.json
+viewer/publish_config.json
+
+# Local derived site build & Drive export cache
+.local/
+.kb_site_cache/
+site/
+
+# macOS
+.DS_Store

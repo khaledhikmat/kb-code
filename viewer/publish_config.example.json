@@ -1,0 +1,11 @@
+{
+  "title": "Knowledge Base",
+  "assets_dir": "../assets",
+  "local_site_dir": "../.local/site",
+  "public_site_dir": "../../site-public",
+  "cache_dir": "../.local/cache",
+  "public_exclude_sections": ["thoughts_ar", "thoughts_en"],
+  "public_include_sections": [],
+  "git_remote": "origin",
+  "git_branch": "main"
+}
